@@ -1,3 +1,5 @@
+> ℹ️ Revisão histórica. A revisão atual é a **R02 (2027)**: veja `LEIA-ME_REVISAO_R02.md`.
+
 # MULTIFUNCTION SHIELD V1 — Revisão R01 (organização) — 2026-11-12
 Zat Electronic · KiCad 10.0 · mesmo padrão do ZATINO PTH/SMD V2
 

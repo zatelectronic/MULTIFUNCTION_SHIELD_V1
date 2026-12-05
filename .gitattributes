@@ -1,2 +1,12 @@
+# MULTIFUNCTION SHIELD V1 - ZAT ELECTRONIC (2027)
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Arquivos binarios (nao converter fim de linha)
+*.png binary
+*.pdf binary
+*.zip binary
+
+# Arquivos de fabricacao Gerber/Excellon gerados pelo KiCad
+*.gbr linguist-generated
+*.drl linguist-generated

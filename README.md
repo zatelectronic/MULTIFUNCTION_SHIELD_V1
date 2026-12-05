@@ -10,7 +10,9 @@
 
 [![KiCad](https://img.shields.io/badge/KiCad-10-blue?logo=kicad&logoColor=white)](https://www.kicad.org/)
 [![Compatível](https://img.shields.io/badge/Compat%C3%ADvel-Arduino%20Uno%20R3-teal)](.)
-[![Versão](https://img.shields.io/badge/Vers%C3%A3o-V1%20R02%20%C2%B7%202026-orange)](#-histórico-de-revisões)
+[![Versão](https://img.shields.io/badge/Vers%C3%A3o-V1%20R02%20%C2%B7%202027-orange)](#-histórico-de-revisões)
+[![Status](https://img.shields.io/badge/Status-Finalizado-success)](#-arquivos-de-produção)
+[![Gerber](https://img.shields.io/badge/Gerber-pronto%20para%20JLCPCB-426FB6)](production/)
 [![Montagem](https://img.shields.io/badge/Montagem-100%25%20PTH-blueviolet)](.)
 [![Parceria](https://img.shields.io/badge/Parceria-JLCPCB-1f6feb)](#-parceria-jlcpcb)
 [![Fabricação](https://img.shields.io/badge/PCB%20fabricada%20pela-JLCPCB-426FB6)](https://jlcpcb.com/pt/)
@@ -31,6 +33,8 @@
 - [Especificações Técnicas](#especificações-técnicas)
 - [Dados da PCB](#dados-da-pcb)
 - [Lista de Materiais](#lista-de-materiais)
+- [📦 Arquivos de Produção](#-arquivos-de-produção)
+- [📘 Manual de Fabricação e Montagem](#-manual-de-fabricação-e-montagem)
 - [🏭 Como Fabricar na JLCPCB](#-como-fabricar-na-jlcpcb)
 - [Aplicações](#aplicações)
 - [Notas de Projeto](#notas-de-projeto)
@@ -40,6 +44,7 @@
   - [Exemplo — LEDs em sequência (sem delay)](#exemplo--leds-em-sequência-sem-delay)
   - [Exemplo — Leitura do potenciômetro e do LDR](#exemplo--leitura-do-potenciômetro-e-do-ldr)
   - [Exemplo — Botões com pull-up e buzzer](#exemplo--botões-com-pull-up-e-buzzer)
+  - [Teste completo da placa](#teste-completo-da-placa)
 - [📅 Histórico de Revisões](#-histórico-de-revisões)
 - [Sobre](#sobre)
 
@@ -95,7 +100,7 @@ As placas deste projeto são **fabricadas pela JLCPCB**. O resultado será mostr
 | ⚡ YouTube Shorts — [@kennethzat](https://youtube.com/@kennethzat) | O shield funcionando + cortes da placa e da montagem | 🔜 Em produção |
 | 💼 LinkedIn — [kennethzat](https://linkedin.com/in/kennethzat) | Posts sobre o projeto | 🔜 Em breve |
 | 📸 Instagram — [@ZATELECTRONIC](https://instagram.com/zatelectronic) | Reels e posts | 🔜 Em breve |
-| 🐙 GitHub — [zatelectronic](https://github.com/zatelectronic) | Arquivos do projeto e este README | ✅ Publicado |
+| 🐙 GitHub — [zatelectronic](https://github.com/zatelectronic) | Projeto completo: KiCad, Gerber, BOM, manual em PDF e programa de teste | ✅ Publicado |
 
 > 🔗 **Quer fabricar a sua?** Faça sua cotação na **[JLCPCB](https://jlcpcb.com/pt/)** com os arquivos deste repositório. O passo a passo está em [Como Fabricar na JLCPCB](#-como-fabricar-na-jlcpcb).
 
@@ -148,7 +153,7 @@ Em uma única placa estão: **4 LEDs coloridos**, **4 botões táteis**, **1 buz
 
 </div>
 
-> 🖼️ Os renders serão atualizados na revisão R02, com os logos ZAT ELECTRONIC e JLCPCB na serigrafia.
+> 🖼️ Renders da revisão R02 (2027), com os logos ZAT ELECTRONIC e JLCPCB na serigrafia.
 
 ---
 
@@ -207,7 +212,7 @@ Em uma única placa estão: **4 LEDs coloridos**, **4 botões táteis**, **1 buz
 | **Tensão de operação** | 5 V (alimentado pelo Arduino) |
 | **Montagem** | 100% PTH (através de furo) |
 | **Ferramenta de projeto** | KiCad 10 |
-| **Versão** | V1 · revisão R02 (dezembro/2026) |
+| **Versão** | V1 · revisão R02 · lançamento 2027 |
 
 ---
 
@@ -219,11 +224,13 @@ Em uma única placa estão: **4 LEDs coloridos**, **4 botões táteis**, **1 buz
 | **Camadas** | 2 (F.Cu / B.Cu) |
 | **Material / espessura** | FR-4, 1,6 mm |
 | **Vias** | Nenhuma |
-| **Largura das trilhas de sinal** | 1,0 mm |
-| **Plano de cobre** | Zona de GND |
-| **Footprints** | 27 |
+| **Largura das trilhas** | 1,0 mm |
+| **Trilhas** | 100 segmentos (85 na face inferior, 15 na superior) |
+| **Plano de cobre** | Zona de GND nas duas faces (isolação 0,3 mm) |
+| **Furos** | 90 metalizados (7 diâmetros) + 4 de fixação de 3,3 mm |
+| **Componentes** | 24 (100% PTH) + 5 logos na serigrafia |
 | **Pads** | 90 PTH · 0 SMD |
-| **Serigrafia** | Textos de identificação + logos ZAT ELECTRONIC, OSHW e JLCPCB |
+| **Serigrafia** | Somente na face superior: legendas + logos ZAT ELECTRONIC, JLCPCB, KiCad e OSHW |
 | **Fabricação** | [JLCPCB](https://jlcpcb.com/pt/) |
 
 ---
@@ -232,7 +239,7 @@ Em uma única placa estão: **4 LEDs coloridos**, **4 botões táteis**, **1 buz
 
 | Ref | Componente | Valor / Cor | Encapsulamento |
 |-----|-----------|------------|----------------|
-| A1 | Arduino Uno R3 | — | Shield (encaixe) |
+| A1 | Barras para shield (empilháveis) | 1×10 + 1×8 + 1×8 + 1×6 | 2,54 mm (encaixe no Arduino Uno R3) |
 | LED1 | LED 5 mm | Azul | PTH 5 mm |
 | LED2 | LED 5 mm | Vermelho | PTH 5 mm |
 | LED3 | LED 5 mm | Verde | PTH 5 mm |
@@ -245,6 +252,52 @@ Em uma única placa estão: **4 LEDs coloridos**, **4 botões táteis**, **1 buz
 | J2 | Conector I2C | GND / VCC / SDA / SCL | Header 4 pinos 2,54 mm |
 | R7, R8, R9, R10, R11 | Resistor | 220 Ω | Axial DIN0204, passo 7,62 mm |
 | R1, R3, R4, R5, R6 | Resistor | 10 kΩ | Axial DIN0204, passo 7,62 mm |
+
+> 🧾 Lista completa em CSV: [`production/MULTIFUNCTION_SHIELD_V1_BOM_R02.csv`](production/MULTIFUNCTION_SHIELD_V1_BOM_R02.csv). Também é preciso um **Arduino Uno R3**.
+
+---
+
+## 📦 Arquivos de Produção
+
+Tudo o que é preciso para fabricar e montar está na pasta [`production/`](production/):
+
+| Arquivo | O que é |
+|---------|---------|
+| [`MULTIFUNCTION_SHIELD_V1__Arduino_UNO_R3_R02.zip`](production/MULTIFUNCTION_SHIELD_V1__Arduino_UNO_R3_R02.zip) | **Gerber + furação** prontos para enviar à JLCPCB (KiCad 10.0.8 + Fabrication Toolkit) |
+| [`MULTIFUNCTION_SHIELD_V1_BOM_R02.csv`](production/MULTIFUNCTION_SHIELD_V1_BOM_R02.csv) | Lista de materiais (24 componentes) |
+| [`MULTIFUNCTION_SHIELD_V1_Manual_Fabricacao_Montagem_R02.pdf`](production/MULTIFUNCTION_SHIELD_V1_Manual_Fabricacao_Montagem_R02.pdf) | Manual completo de fabricação e montagem |
+
+<details>
+<summary><b>Conteúdo do pacote Gerber</b></summary>
+
+<br/>
+
+| Arquivo | Camada |
+|---------|--------|
+| `-F_Cu.gtl` / `-B_Cu.gbl` | Cobre superior / inferior |
+| `-F_Mask.gts` / `-B_Mask.gbs` | Máscara de solda superior / inferior |
+| `-F_Silkscreen.gto` / `-B_Silkscreen.gbo` | Serigrafia superior / inferior (vazia) |
+| `-F_Paste.gtp` / `-B_Paste.gbp` | Pasta de solda (vazias: não há SMD) |
+| `-Edge_Cuts.gm1` | Contorno da placa |
+| `-PTH.drl` / `-NPTH.drl` | Furação metalizada (90 furos) / não metalizada (4 furos) |
+| `-PTH-drl_map.gbr` / `-NPTH-drl_map.gbr` | Mapas de furação |
+
+</details>
+
+---
+
+## 📘 Manual de Fabricação e Montagem
+
+O [**manual em PDF**](production/MULTIFUNCTION_SHIELD_V1_Manual_Fabricacao_Montagem_R02.pdf) (22 páginas) leva do arquivo Gerber à placa funcionando:
+
+1. Visão geral e especificações
+2. Os arquivos Gerber explicados, camada por camada, com a tabela de furos
+3. Como pedir a placa na JLCPCB (passo a passo e opções recomendadas)
+4. Lista de materiais e ferramentas
+5. **Montagem em 10 passos**, com a posição de cada componente destacada na placa
+6. Polaridade dos LEDs, do buzzer e dos conectores
+7. Inspeção, testes com multímetro e primeiro teste com o Arduino
+8. Solução de problemas
 
 ---
 
@@ -260,7 +313,7 @@ Qualquer pessoa pode fabricar este shield com os arquivos deste repositório.
 - No mesmo diálogo, clique em **Gerar arquivos de furação** (formato Excellon)
 - Compacte todos os arquivos em um **.zip**
 
-> 💡 Também dá para usar o plugin [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit), que gera Gerber, furação, BOM e posição no formato da JLCPCB com um clique.
+> 💡 Atalho: o pacote pronto já está em [`production/`](production/). Ele foi gerado com o plugin [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit), que cria o .zip no formato da JLCPCB com um clique.
 
 **2. Fazer a cotação na JLCPCB**
 
@@ -282,7 +335,7 @@ Qualquer pessoa pode fabricar este shield com os arquivos deste repositório.
 - Use o **visualizador de Gerber** do site para conferir as camadas e a serigrafia
 - Escolha o frete, finalize o pedido e acompanhe a produção pelo painel da JLCPCB
 
-> 📁 Os arquivos de fabricação prontos ficarão na pasta `production/` a partir da revisão R02.
+> 📘 Mais detalhes, com imagens de cada camada, no [manual em PDF](production/MULTIFUNCTION_SHIELD_V1_Manual_Fabricacao_Montagem_R02.pdf).
 
 ---
 
@@ -304,6 +357,7 @@ Qualquer pessoa pode fabricar este shield com os arquivos deste repositório.
 - ⚠️ **Borne J1 (D11/D12):** ligado direto ao Arduino, sem proteção. Use sinais de 0 a 5 V e no máximo 20 mA por pino.
 - ℹ️ **I2C:** a placa não tem resistores de pull-up em SDA/SCL; a maioria dos módulos I2C já tem.
 - ℹ️ **Botões:** têm pull-up externo de 10 kΩ. Use `pinMode(pino, INPUT)`; pressionado = `LOW`.
+- ℹ️ **LDR:** ligado ao GND, com R1 de 10 kΩ para +5 V: quanto mais luz, menor a leitura em A1.
 
 ---
 
@@ -323,7 +377,16 @@ MULTIFUNCTION_SHIELD_V1/
 ├── imagem_1.png                        # Render 3D: vista superior
 ├── imagem_2.png                        # Render 3D: isométrica frontal
 ├── imagem_3.png                        # Render 3D: isométrica traseira
+├── fabrication-toolkit-options.json    # Opções do plugin Fabrication Toolkit
+├── production/                         # Arquivos de produção (R02)
+│   ├── MULTIFUNCTION_SHIELD_V1__Arduino_UNO_R3_R02.zip            # Gerber + furação
+│   ├── MULTIFUNCTION_SHIELD_V1_BOM_R02.csv                         # Lista de materiais
+│   └── MULTIFUNCTION_SHIELD_V1_Manual_Fabricacao_Montagem_R02.pdf  # Manual
+├── examples/
+│   └── TESTE_COMPLETO/TESTE_COMPLETO.ino  # Teste de todos os periféricos
+├── archive_3d_models.log               # Log do plugin que arquivou os modelos 3D
 ├── LEIA-ME_REVISAO_R01.md              # Notas da revisão R01
+├── LEIA-ME_REVISAO_R02.md              # Notas da revisão R02 (2027)
 └── README.md
 ```
 
@@ -408,6 +471,14 @@ void loop() {
 }
 ```
 
+### Teste completo da placa
+
+O sketch [`examples/TESTE_COMPLETO/TESTE_COMPLETO.ino`](examples/TESTE_COMPLETO/TESTE_COMPLETO.ino) testa todos os periféricos de uma vez, sem `delay()`:
+
+- ao ligar: varredura dos 4 LEDs, bipe e busca de dispositivos no I2C (J2)
+- botões SW1–SW4 acendem LED1–LED4 e bipam
+- a cada 500 ms, o Monitor Serial (9600 baud) mostra POT, LDR, botões e as entradas D11/D12 do borne
+
 ---
 
 ## 📅 Histórico de Revisões
@@ -417,8 +488,8 @@ void loop() {
 | 28/06/2026 | V1 | Primeira publicação no GitHub: esquemático, PCB, renders e README |
 | 12/11/2026 | V1 · R01 | Reorganização: esquemático em capa A2 + 3 folhas, reanotação, footprints KiCad 10 / ZAT com modelos 3D, correção do contorno e dos courtyards, README corrigido (botões com pull-up) — ver `LEIA-ME_REVISAO_R01.md` |
 | 13/11/2026 | V1 · R01 | Ajustes finais da revisão R01 e atualização do repositório |
-| 05/12/2026 | V1 · R02 | **Parceria JLCPCB**: README reescrito (seção da parceria, como fabricar, dados da PCB, exemplos com `millis()`) e logos JLCPCB na biblioteca ZAT |
-| 🔜 | V1 · R02 | Logos ZAT ELECTRONIC + JLCPCB na serigrafia, DRC, novos renders e arquivos de fabricação em `production/` |
+| 05/12/2026 | V1 · R02 | **Versão de lançamento 2027** com a parceria JLCPCB: logos ZAT ELECTRONIC + JLCPCB na serigrafia, ano 2027 na placa e nos blocos de título, novos renders, Gerber/BOM/manual em `production/`, teste completo em `examples/` e caminhos dos modelos 3D corrigidos — ver `LEIA-ME_REVISAO_R02.md` |
+| 2027 | V1 · R02 | 🚀 **Lançamento** da placa com fabricação JLCPCB |
 
 ### 🗓️ Linha do tempo da parceria
 
@@ -426,8 +497,8 @@ void loop() {
 |------|-------|
 | 18/09/2026 | Primeiro contato da JLCPCB com a ZAT ELECTRONIC |
 | 04/12/2026 | Parceria fechada para o MULTIFUNCTION SHIELD V1 (YouTube, LinkedIn, Instagram e GitHub) |
-| 05/12/2026 | Início da revisão R02 com o logo da JLCPCB na placa |
-| 🔜 | Fabricação das placas na JLCPCB |
+| 05/12/2026 | Revisão R02 concluída: logo da JLCPCB na placa e arquivos de produção prontos |
+| 2027 | Lançamento do shield e fabricação das placas na JLCPCB |
 | 🔜 | Vídeo completo e Short no YouTube |
 
 ---
@@ -442,7 +513,7 @@ Projetado por **ZAT ELECTRONIC** · Kenneth Zat, Engenheiro Eletrônico
 
 **Em parceria com [JLCPCB](https://jlcpcb.com/pt/)** 🤝
 
-*MULTIFUNCTION SHIELD V1 — 2026 — Made in Brazil 🇧🇷*
+*MULTIFUNCTION SHIELD V1 — 2027 — Made in Brazil 🇧🇷*
 
 [![Site](https://img.shields.io/badge/Site-zatelectronic.github.io-black)](https://zatelectronic.github.io)
 [![YouTube](https://img.shields.io/badge/YouTube-@kennethzat-red?logo=youtube&logoColor=white)](https://youtube.com/@kennethzat)

@@ -87,3 +87,4 @@
 11-13 22:56:47 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: LED2
 11-13 22:56:47 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${ZAT_3D}/LED 5MM/LED 5mm Red.step
 11-13 22:56:47 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${ZAT_3D}/LED 5MM/LED 5mm Red.step
+12-05 revisao R02 (2027): nomes .STEP corrigidos para .step no .kicad_pcb (compatibilidade Linux/macOS); nenhum modelo novo.

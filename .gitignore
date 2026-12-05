@@ -1,3 +1,4 @@
+# MULTIFUNCTION SHIELD V1 - ZAT ELECTRONIC (2027)
 # For PCBs designed using KiCad: https://www.kicad.org/
 # Format documentation: https://kicad.org/help/file-formats/
 
@@ -30,3 +31,6 @@ fp-info-cache
 *.xml
 *.csv
 .history/
+
+# Backups do plugin Fabrication Toolkit
+production/backups/

@@ -6,8 +6,8 @@
 	(paper "A2")
 	(title_block
 		(title "MULTIFUNCTION SHIELD V1 · Arduino UNO R3")
-		(date "2026-11-12")
-		(rev "R01")
+		(date "2027")
+		(rev "R02")
 		(company "ZAT ELECTRONIC")
 		(comment 1 "Kenneth Zat")
 		(comment 2 "Kenneth Zat (CEO)")
