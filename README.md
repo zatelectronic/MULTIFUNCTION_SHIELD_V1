@@ -4,13 +4,17 @@
 
 # MULTIFUNCTION SHIELD V1
 
-**Shield multifuncional para Arduino Uno com LEDs, botões, buzzer, potenciômetro, LDR, conector I2C e borne de terminais — tudo em uma única placa de expansão**
+**Shield multifuncional para Arduino Uno R3 com LEDs, botões, buzzer, potenciômetro, LDR, conector I2C e borne de terminais em uma única placa de expansão**
+
+### 🤝 Projeto em parceria com a [JLCPCB](https://jlcpcb.com/pt/)
 
 [![KiCad](https://img.shields.io/badge/KiCad-10-blue?logo=kicad&logoColor=white)](https://www.kicad.org/)
 [![Compatível](https://img.shields.io/badge/Compat%C3%ADvel-Arduino%20Uno%20R3-teal)](.)
-[![Versão](https://img.shields.io/badge/Vers%C3%A3o-V1%202025-orange)](.)
-[![Montagem](https://img.shields.io/badge/Montagem-PTH-blueviolet)](.)
-[![ZAT ELECTRONIC](https://img.shields.io/badge/Feito%20por-ZAT%20ELECTRONIC-black)](.)
+[![Versão](https://img.shields.io/badge/Vers%C3%A3o-V1%20R02%20%C2%B7%202026-orange)](#-histórico-de-revisões)
+[![Montagem](https://img.shields.io/badge/Montagem-100%25%20PTH-blueviolet)](.)
+[![Parceria](https://img.shields.io/badge/Parceria-JLCPCB-1f6feb)](#-parceria-jlcpcb)
+[![Fabricação](https://img.shields.io/badge/PCB%20fabricada%20pela-JLCPCB-426FB6)](https://jlcpcb.com/pt/)
+[![ZAT ELECTRONIC](https://img.shields.io/badge/Feito%20por-ZAT%20ELECTRONIC-black)](https://zatelectronic.github.io)
 [![Made in Brazil](https://img.shields.io/badge/Made%20in-Brazil%20%F0%9F%87%A7%F0%9F%87%B7-009c3b)](.)
 
 </div>
@@ -19,32 +23,106 @@
 
 ## 📋 Índice
 
-- [MULTIFUNCTION SHIELD V1](#multifunction-shield-v1)
-  - [📋 Índice](#-índice)
-  - [Visão Geral](#visão-geral)
-  - [Renders 3D](#renders-3d)
-  - [Funcionalidades](#funcionalidades)
-  - [Mapa de Pinos](#mapa-de-pinos)
-  - [Especificações Técnicas](#especificações-técnicas)
-  - [Lista de Materiais](#lista-de-materiais)
-  - [Aplicações](#aplicações)
-  - [Estrutura do Repositório](#estrutura-do-repositório)
-  - [Como Usar](#como-usar)
-    - [Instalação](#instalação)
-    - [Exemplo — Piscar os 4 LEDs em sequência](#exemplo--piscar-os-4-leds-em-sequência)
-    - [Exemplo — Leitura do potenciômetro e LDR](#exemplo--leitura-do-potenciômetro-e-ldr)
-    - [Exemplo — Botões com pull-down](#exemplo--botões-com-pull-down)
-  - [Sobre](#sobre)
+- [🤝 Parceria JLCPCB](#-parceria-jlcpcb)
+- [Visão Geral](#visão-geral)
+- [Renders 3D](#renders-3d)
+- [Funcionalidades](#funcionalidades)
+- [Mapa de Pinos](#mapa-de-pinos)
+- [Especificações Técnicas](#especificações-técnicas)
+- [Dados da PCB](#dados-da-pcb)
+- [Lista de Materiais](#lista-de-materiais)
+- [🏭 Como Fabricar na JLCPCB](#-como-fabricar-na-jlcpcb)
+- [Aplicações](#aplicações)
+- [Notas de Projeto](#notas-de-projeto)
+- [Estrutura do Repositório](#estrutura-do-repositório)
+- [Como Usar](#como-usar)
+  - [Instalação](#instalação)
+  - [Exemplo — LEDs em sequência (sem delay)](#exemplo--leds-em-sequência-sem-delay)
+  - [Exemplo — Leitura do potenciômetro e do LDR](#exemplo--leitura-do-potenciômetro-e-do-ldr)
+  - [Exemplo — Botões com pull-up e buzzer](#exemplo--botões-com-pull-up-e-buzzer)
+- [📅 Histórico de Revisões](#-histórico-de-revisões)
+- [Sobre](#sobre)
+
+---
+
+## 🤝 Parceria JLCPCB
+
+<div align="center">
+
+### ZAT ELECTRONIC × JLCPCB
+
+**Do esquemático no KiCad à placa funcionando em cima do Arduino, com fabricação JLCPCB**
+
+</div>
+
+A **ZAT ELECTRONIC** tem o prazer de anunciar a parceria com a **[JLCPCB](https://jlcpcb.com/pt/)**, uma das maiores plataformas de fabricação de PCB e prototipagem do mundo, para o lançamento do **MULTIFUNCTION SHIELD V1**.
+
+As placas deste projeto são **fabricadas pela JLCPCB**. O resultado será mostrado de ponta a ponta no canal: do arquivo Gerber saindo do KiCad até o shield montado e testado com o Arduino.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎯 Por que a JLCPCB?
+
+- 🏭 **Fabricação profissional** de PCB com qualidade industrial, também para quem está começando
+- ⚡ **Do Gerber à cotação em minutos**: basta enviar o arquivo no site
+- 🔧 **Ecossistema completo**: PCB, montagem SMT, EasyEDA, impressão 3D (JLC3DP) e usinagem CNC
+- 🌎 **Atendimento em português** para a comunidade maker brasileira
+- 🧪 **Ideal para projetos open source** como este: qualquer pessoa pode fabricar a mesma placa com os arquivos do repositório
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 O que a parceria entrega
+
+- 🎬 **Vídeo completo no YouTube**: para que serve o shield, envio do Gerber e cotação no site da JLCPCB, montagem e testes com o Arduino
+- ⚡ **Short no YouTube**: o shield funcionando em poucos segundos
+- 💼 **LinkedIn**: os bastidores do projeto
+- 📸 **Instagram**: Reels e posts da placa e da montagem
+- 🐙 **GitHub**: projeto completo e aberto neste repositório
+- 🖨️ **Logo da JLCPCB na serigrafia** da placa, ao lado do logo da ZAT
+
+</td>
+</tr>
+</table>
+
+### 🎬 Conteúdo da parceria
+
+| Plataforma | Conteúdo | Status |
+|------------|----------|--------|
+| ▶️ YouTube — [@kennethzat](https://youtube.com/@kennethzat) | Vídeo completo: projeto, fabricação na JLCPCB, montagem e testes | 🔜 Em produção |
+| ⚡ YouTube Shorts — [@kennethzat](https://youtube.com/@kennethzat) | O shield funcionando + cortes da placa e da montagem | 🔜 Em produção |
+| 💼 LinkedIn — [kennethzat](https://linkedin.com/in/kennethzat) | Posts sobre o projeto | 🔜 Em breve |
+| 📸 Instagram — [@ZATELECTRONIC](https://instagram.com/zatelectronic) | Reels e posts | 🔜 Em breve |
+| 🐙 GitHub — [zatelectronic](https://github.com/zatelectronic) | Arquivos do projeto e este README | ✅ Publicado |
+
+> 🔗 **Quer fabricar a sua?** Faça sua cotação na **[JLCPCB](https://jlcpcb.com/pt/)** com os arquivos deste repositório. O passo a passo está em [Como Fabricar na JLCPCB](#-como-fabricar-na-jlcpcb).
+
+### 🙏 Agradecimento
+
+Meu muito obrigado à **JLCPCB** e à equipe de marketing em português pelo apoio a este projeto e pela confiança no trabalho da ZAT ELECTRONIC. Parcerias assim aproximam a fabricação profissional de PCB de estudantes, professores e makers do Brasil, e fazem projetos abertos como este chegarem a mais gente. 🇧🇷
+
+<details>
+<summary>🌎 <b>English summary</b></summary>
+
+<br/>
+
+**MULTIFUNCTION SHIELD V1** is an open-source Arduino Uno R3 shield designed by **ZAT ELECTRONIC** (Brazil) in KiCad 10, featuring 4 LEDs, 4 push buttons, a buzzer, a potentiometer, an LDR, an I2C header and a screw terminal block.
+
+This project is made **in partnership with [JLCPCB](https://jlcpcb.com/)**: the boards are manufactured by JLCPCB, and the whole journey, from Gerber upload and online quote to assembly and testing, is shown on YouTube ([@kennethzat](https://youtube.com/@kennethzat)), LinkedIn and Instagram. Thank you, JLCPCB, for supporting open hardware and the Brazilian maker community!
+
+</details>
 
 ---
 
 ## Visão Geral
 
-**MULTIFUNCTION SHIELD V1** é uma placa de expansão (shield) para **Arduino Uno R3**, projetada pela **ZAT ELECTRONIC** utilizando **KiCad 10**. O shield encaixa diretamente nos conectores do Arduino e disponibiliza um conjunto completo de periféricos prontos para uso imediato em projetos de aprendizado, prototipagem e experimentos com eletrônica e programação.
+O **MULTIFUNCTION SHIELD V1** é uma placa de expansão (shield) para **Arduino Uno R3**, projetada pela **ZAT ELECTRONIC** no **KiCad 10**. O shield encaixa direto nos conectores do Arduino e traz um conjunto completo de periféricos prontos para usar em aulas, prototipagem e experimentos com eletrônica e programação.
 
-Em uma única placa são integrados: **4 LEDs coloridos**, **4 botões tácteis**, **1 buzzer**, **1 potenciômetro**, **1 sensor LDR**, **1 conector I2C** (GND / VCC / SDA / SCL) e **1 borne de terminais** — cobrindo as principais necessidades de entrada e saída para projetos com Arduino.
+Em uma única placa estão: **4 LEDs coloridos**, **4 botões táteis**, **1 buzzer**, **1 potenciômetro**, **1 sensor LDR**, **1 conector I2C** (GND / VCC / SDA / SCL) e **1 borne de terminais**.
 
-> 💡 Ideal para aulas, workshops, laboratórios maker e iniciantes em eletrônica e programação com Arduino.
+> 💡 Ideal para aulas, workshops, laboratórios maker e quem está começando em eletrônica e Arduino.
 
 ---
 
@@ -54,38 +132,40 @@ Em uma única placa são integrados: **4 LEDs coloridos**, **4 botões tácteis*
 
 <img src="imagem_1.png" alt="Vista Superior" width="700"/>
 
-*Vista superior — LEDs coloridos, botões tácteis, buzzer, potenciômetro e LDR*
+*Vista superior: LEDs coloridos, botões táteis, buzzer, potenciômetro e LDR*
 
 <br/>
 
 <img src="imagem_2.png" alt="Vista Isométrica Frontal" width="700"/>
 
-*Vista isométrica frontal — pinout Arduino Uno R3 e conector I2C*
+*Vista isométrica frontal: pinagem do Arduino Uno R3 e conector I2C*
 
 <br/>
 
 <img src="imagem_3.png" alt="Vista Isométrica Traseira" width="700"/>
 
-*Vista isométrica traseira — borne de terminais, pinos analógicos e digitais*
+*Vista isométrica traseira: borne de terminais, pinos analógicos e digitais*
 
 </div>
+
+> 🖼️ Os renders serão atualizados na revisão R02, com os logos ZAT ELECTRONIC e JLCPCB na serigrafia.
 
 ---
 
 ## Funcionalidades
 
-- ✅ **4 LEDs 5mm PTH** — azul (LED1), vermelho (LED2), verde (LED3) e amarelo (LED4)
-- ✅ **4 botões tácteis** (SW1–SW4) — 6×6×5mm PTH, com resistores pull-up 10KΩ (ativos em nível baixo)
-- ✅ **1 buzzer PTH** (BZ1) — sinalização sonora ativa
-- ✅ **1 potenciômetro 10KΩ** (RV1) — entrada analógica ajustável
-- ✅ **1 sensor LDR** (R2) — leitura de luminosidade ambiente (divisor com R1 10KΩ)
-- ✅ **1 conector I2C** (J2 — 4 pinos: GND / VCC / SDA / SCL) — expansão para displays, sensores e módulos I2C
-- ✅ **1 borne de terminais KRE 3 pinos** (J1 — D11 / D12 / GND) — conexão externa por parafuso
-- ✅ **Resistores de proteção 220Ω** (R7–R11) — para os LEDs e buzzer
-- ✅ **Resistores pull-up 10KΩ** (R1, R3–R6) — para LDR e botões
-- ✅ **Encaixe direto** no Arduino Uno R3 — sem soldagem adicional no Arduino
-- ✅ **Todos os componentes PTH** — montagem manual simples
-- ✅ **Made in Brazil** — serigrafia na PCB
+- ✅ **4 LEDs 5 mm PTH**: azul (LED1), vermelho (LED2), verde (LED3) e amarelo (LED4)
+- ✅ **4 botões táteis** (SW1–SW4) 6×6×5 mm PTH, com pull-up de 10 kΩ (pressionado = LOW)
+- ✅ **1 buzzer ativo PTH** (BZ1) para sinalização sonora
+- ✅ **1 potenciômetro 10 kΩ** (RV1) como entrada analógica ajustável
+- ✅ **1 sensor LDR** (R2) para medir a luminosidade ambiente (divisor com R1 de 10 kΩ)
+- ✅ **1 conector I2C** (J2, 4 pinos: GND / VCC / SDA / SCL) para displays, sensores e módulos I2C
+- ✅ **1 borne de terminais KRE 3 vias** (J1: D11 / D12 / GND) para conexão externa por parafuso
+- ✅ **Resistores de 220 Ω** (R7–R11) para os LEDs e o buzzer
+- ✅ **Resistores de 10 kΩ** (R1, R3–R6) para o LDR e os botões
+- ✅ **Encaixe direto** no Arduino Uno R3, sem solda no Arduino
+- ✅ **100% PTH**: montagem manual simples, ótima para aprender a soldar
+- ✅ **Made in Brazil** e logos **ZAT ELECTRONIC × JLCPCB** na serigrafia
 
 ---
 
@@ -93,20 +173,20 @@ Em uma única placa são integrados: **4 LEDs coloridos**, **4 botões tácteis*
 
 | Periférico | Pino Arduino | Descrição |
 |------------|-------------|-----------|
-| **LED1** — LED Azul | D2 | Saída digital |
-| **LED2** — LED Vermelho | D3 | Saída digital (PWM) |
-| **LED3** — LED Verde | D4 | Saída digital |
-| **LED4** — LED Amarelo | D5 | Saída digital (PWM) |
-| **SW1** — Botão 1 | D6 | Entrada digital (LOW = pressionado) |
-| **SW2** — Botão 2 | D7 | Entrada digital (LOW = pressionado) |
-| **SW3** — Botão 3 | D8 | Entrada digital (LOW = pressionado) |
-| **SW4** — Botão 4 | D9 | Entrada digital (LOW = pressionado) |
-| **BZ1** — Buzzer | D10 | Saída digital (PWM) |
-| **RV1** — Potenciômetro | A0 | Entrada analógica |
-| **R2** — Sensor de luz (LDR) | A1 | Entrada analógica |
-| **J2 SDA** — I2C Dados | A4 (SDA) | Comunicação I2C |
-| **J2 SCL** — I2C Clock | A5 (SCL) | Comunicação I2C |
-| **J1** — Borne | D11 / D12 / GND | Terminal externo |
+| **LED1** (azul) | D2 | Saída digital |
+| **LED2** (vermelho) | D3 | Saída digital (PWM) |
+| **LED3** (verde) | D4 | Saída digital |
+| **LED4** (amarelo) | D5 | Saída digital (PWM) |
+| **SW1** (botão 1) | D6 | Entrada digital (LOW = pressionado) |
+| **SW2** (botão 2) | D7 | Entrada digital (LOW = pressionado) |
+| **SW3** (botão 3) | D8 | Entrada digital (LOW = pressionado) |
+| **SW4** (botão 4) | D9 | Entrada digital (LOW = pressionado) |
+| **BZ1** (buzzer) | D10 | Saída digital (PWM) |
+| **RV1** (potenciômetro) | A0 | Entrada analógica |
+| **R2** (LDR) | A1 | Entrada analógica |
+| **J2 SDA** (I2C dados) | A4 (SDA) | Comunicação I2C |
+| **J2 SCL** (I2C clock) | A5 (SCL) | Comunicação I2C |
+| **J1** (borne) | D11 / D12 / GND | Terminal externo |
 
 ---
 
@@ -115,19 +195,36 @@ Em uma única placa são integrados: **4 LEDs coloridos**, **4 botões tácteis*
 | Parâmetro | Valor |
 |-----------|-------|
 | **Compatibilidade** | Arduino Uno R3 (encaixe direto) |
-| **LEDs** | 4x 5mm PTH — azul, vermelho, verde, amarelo |
-| **Botões** | 4x tácteis 6×6×5mm PTH |
-| **Buzzer** | 1x PTH ativo |
-| **Potenciômetro** | 1x 10KΩ PTH |
-| **Sensor de Luz** | 1x LDR PTH |
-| **Conector I2C** | 1x header 4 pinos 2,54mm (GND / VCC / SDA / SCL) |
-| **Borne de Terminais** | 1x KRE 3 pinos, passo 5,0mm (D11 / D12 / GND) |
-| **Resistores LEDs/Buzzer** | 220Ω — R7, R8, R9, R10, R11 |
-| **Resistores Pull-up** | 10KΩ — R1 (LDR), R3, R4, R5, R6 (botões) |
-| **Tensão de operação** | 5V (alimentado pelo Arduino) |
-| **Tipo de montagem** | PTH — Através-furo |
-| **Ferramenta de Projeto** | KiCad 10 |
-| **Versão** | V1 — 2025 |
+| **LEDs** | 4× 5 mm PTH: azul, vermelho, verde, amarelo |
+| **Botões** | 4× táteis 6×6×5 mm PTH, pull-up 10 kΩ |
+| **Buzzer** | 1× ativo PTH, 12 × 9,5 mm, passo 7,6 mm |
+| **Potenciômetro** | 1× 10 kΩ PTH (Piher T-16H, horizontal) |
+| **Sensor de luz** | 1× LDR 5 mm PTH |
+| **Conector I2C** | 1× header 4 pinos 2,54 mm (GND / VCC / SDA / SCL) |
+| **Borne de terminais** | 1× KRE 3 vias, passo 5,0 mm (D11 / D12 / GND) |
+| **Resistores LEDs/buzzer** | 220 Ω: R7, R8, R9, R10, R11 |
+| **Resistores pull-up / divisor** | 10 kΩ: R1 (LDR), R3, R4, R5, R6 (botões) |
+| **Tensão de operação** | 5 V (alimentado pelo Arduino) |
+| **Montagem** | 100% PTH (através de furo) |
+| **Ferramenta de projeto** | KiCad 10 |
+| **Versão** | V1 · revisão R02 (dezembro/2026) |
+
+---
+
+## Dados da PCB
+
+| Parâmetro | Valor |
+|-----------|-------|
+| **Dimensões** | 68,53 × 53,30 mm (formato Arduino Uno) |
+| **Camadas** | 2 (F.Cu / B.Cu) |
+| **Material / espessura** | FR-4, 1,6 mm |
+| **Vias** | Nenhuma |
+| **Largura das trilhas de sinal** | 1,0 mm |
+| **Plano de cobre** | Zona de GND |
+| **Footprints** | 27 |
+| **Pads** | 90 PTH · 0 SMD |
+| **Serigrafia** | Textos de identificação + logos ZAT ELECTRONIC, OSHW e JLCPCB |
+| **Fabricação** | [JLCPCB](https://jlcpcb.com/pt/) |
 
 ---
 
@@ -136,30 +233,77 @@ Em uma única placa são integrados: **4 LEDs coloridos**, **4 botões tácteis*
 | Ref | Componente | Valor / Cor | Encapsulamento |
 |-----|-----------|------------|----------------|
 | A1 | Arduino Uno R3 | — | Shield (encaixe) |
-| LED1 | LED 5mm | Azul | PTH 5mm |
-| LED2 | LED 5mm | Vermelho | PTH 5mm |
-| LED3 | LED 5mm | Verde | PTH 5mm |
-| LED4 | LED 5mm | Amarelo | PTH 5mm |
-| SW1–SW4 | Botão Táctil | 6×6×5mm | PTH |
-| BZ1 | Buzzer | Ativo | PTH |
-| RV1 | Potenciômetro | 10KΩ | PTH |
-| R2 | Sensor de Luz (LDR) | LDR 5mm | PTH Vertical |
-| J1 | Borne de Terminais | D11 / D12 / GND | KRE 3 pinos 5,0mm |
-| J2 | Conector I2C | GND / VCC / SDA / SCL | Header 4 pinos 2,54mm |
-| R7, R8, R9, R10, R11 | Resistor de proteção | 220Ω | Axial DIN0204 PTH |
-| R1, R3, R4, R5, R6 | Resistor pull-up | 10KΩ | Axial DIN0204 PTH |
+| LED1 | LED 5 mm | Azul | PTH 5 mm |
+| LED2 | LED 5 mm | Vermelho | PTH 5 mm |
+| LED3 | LED 5 mm | Verde | PTH 5 mm |
+| LED4 | LED 5 mm | Amarelo | PTH 5 mm |
+| SW1–SW4 | Botão tátil | 6×6×5 mm | PTH |
+| BZ1 | Buzzer | Ativo, 12 × 9,5 mm | PTH, passo 7,6 mm |
+| RV1 | Potenciômetro | 10 kΩ | PTH, Piher T-16H horizontal |
+| R2 | Sensor de luz (LDR) | LDR 5 mm | PTH vertical |
+| J1 | Borne de terminais | D11 / D12 / GND | KRE 3 vias, 5,0 mm (DG306) |
+| J2 | Conector I2C | GND / VCC / SDA / SCL | Header 4 pinos 2,54 mm |
+| R7, R8, R9, R10, R11 | Resistor | 220 Ω | Axial DIN0204, passo 7,62 mm |
+| R1, R3, R4, R5, R6 | Resistor | 10 kΩ | Axial DIN0204, passo 7,62 mm |
+
+---
+
+## 🏭 Como Fabricar na JLCPCB
+
+Qualquer pessoa pode fabricar este shield com os arquivos deste repositório.
+
+**1. Gerar os arquivos de fabricação no KiCad 10**
+
+- Abra `MULTIFUNCTION_SHIELD_V1.kicad_pcb` no editor de PCB
+- Rode o **DRC** (Inspecionar → Verificador de Regras de Projeto)
+- **Arquivo → Fabricação → Gerber**: camadas F.Cu, B.Cu, F.SilkS, B.SilkS, F.Mask, B.Mask e Edge.Cuts
+- No mesmo diálogo, clique em **Gerar arquivos de furação** (formato Excellon)
+- Compacte todos os arquivos em um **.zip**
+
+> 💡 Também dá para usar o plugin [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit), que gera Gerber, furação, BOM e posição no formato da JLCPCB com um clique.
+
+**2. Fazer a cotação na JLCPCB**
+
+- Acesse **[jlcpcb.com/pt](https://jlcpcb.com/pt/)** e clique em **Adicionar arquivo Gerber**
+- Envie o `.zip`: o site identifica sozinho as dimensões (68,53 × 53,30 mm) e as 2 camadas
+- Confira as opções principais:
+
+| Opção | Valor para este projeto |
+|-------|------------------------|
+| Material base | FR-4 |
+| Camadas | 2 |
+| Espessura | 1,6 mm |
+| Cor da máscara | à sua escolha |
+| Acabamento | HASL (padrão) ou ENIG |
+| Montagem | Não (todos os componentes são PTH, montagem manual) |
+
+**3. Conferir e pedir**
+
+- Use o **visualizador de Gerber** do site para conferir as camadas e a serigrafia
+- Escolha o frete, finalize o pedido e acompanhe a produção pelo painel da JLCPCB
+
+> 📁 Os arquivos de fabricação prontos ficarão na pasta `production/` a partir da revisão R02.
 
 ---
 
 ## Aplicações
 
-- 🎓 **Ensino de eletrônica e programação** — plataforma completa para aprender Arduino do zero
-- 🔬 **Prototipagem rápida** — periféricos prontos sem necessidade de protoboard
-- 🏫 **Laboratórios maker e escolas técnicas** — kit de experimentos em uma única placa
-- 🎮 **Projetos interativos** — jogos, quizzes e desafios com LEDs e botões
-- 📡 **Integração com módulos I2C** — displays OLED, sensores de temperatura, RTC, etc.
-- 🔊 **Projetos sonoros** — alarmes, melodias e sinalizações com buzzer
-- 🌅 **Automação com luz** — controle baseado em luminosidade via LDR
+- 🎓 **Ensino de eletrônica e programação**: plataforma completa para aprender Arduino do zero
+- 🔬 **Prototipagem rápida**: periféricos prontos, sem protoboard
+- 🏫 **Laboratórios maker e escolas técnicas**: kit de experimentos em uma única placa
+- 🎮 **Projetos interativos**: jogos, quizzes e desafios com LEDs e botões
+- 📡 **Módulos I2C**: displays OLED, sensores de temperatura, RTC etc.
+- 🔊 **Projetos sonoros**: alarmes e sinalizações com o buzzer
+- 🌅 **Automação com luz**: controle por luminosidade com o LDR
+
+---
+
+## Notas de Projeto
+
+- ⚠️ **Buzzer:** ligado direto no D10 por 220 Ω (~23 mA). Use buzzer **ativo**; um buzzer magnético precisaria de transistor.
+- ⚠️ **Borne J1 (D11/D12):** ligado direto ao Arduino, sem proteção. Use sinais de 0 a 5 V e no máximo 20 mA por pino.
+- ℹ️ **I2C:** a placa não tem resistores de pull-up em SDA/SCL; a maioria dos módulos I2C já tem.
+- ℹ️ **Botões:** têm pull-up externo de 10 kΩ. Use `pinMode(pino, INPUT)`; pressionado = `LOW`.
 
 ---
 
@@ -167,31 +311,23 @@ Em uma única placa são integrados: **4 LEDs coloridos**, **4 botões tácteis*
 
 ```
 MULTIFUNCTION_SHIELD_V1/
-├── MULTIFUNCTION_SHIELD_V1.kicad_pro        # Arquivo de projeto KiCad
-├── MULTIFUNCTION_SHIELD_V1.kicad_sch        # Esquemático: capa A2 + folhas ARDUINO / ENTRADAS / SAIDAS (KiCad 10)
-├── MULTIFUNCTION_SHIELD_V1.kicad_pcb        # Layout da PCB (KiCad 10)
-├── MULTIFUNCTION_SHIELD_V1.kicad_prl        # Configurações locais
-├── packages3D/                              # Modelos 3D arquivados
-│   ├── LED 5mm Blue.step
-│   ├── LED 5mm Red.step
-│   ├── LED 5mm Green.step
-│   ├── LED 5mm Yellow.step
-│   ├── SW_PUSH_6mm_H5mm.wrl
-│   ├── Buzzer_12x9.5RM7.6.wrl
-│   ├── Rez10K.stp
-│   ├── R_LDR_5.1x4.3mm_P3.4mm_Vertical.wrl
-│   ├── DG306-5.0-03P-12-00AH.STEP
-│   ├── PinHeader_1x04_P2.54mm_Vertical.wrl
-│   ├── SIL_Socket06_.stp
-│   ├── SIL_Socket08_.stp
-│   ├── SIL_Socket10_.stp
-│   └── Resistor Axial 0.5W *.STEP
-├── fp-info-cache                            # Cache de footprints
-├── imagem_1.png                             # Render 3D superior
-├── imagem_2.png                             # Render 3D isométrico frontal
-├── imagem_3.png                             # Render 3D isométrico traseiro
+├── MULTIFUNCTION_SHIELD_V1.kicad_pro   # Projeto KiCad 10
+├── MULTIFUNCTION_SHIELD_V1.kicad_sch   # Esquemático: capa A2 (folha raiz)
+├── ARDUINO.kicad_sch                   # Folha 02: conectores do Arduino Uno R3
+├── ENTRADAS.kicad_sch                  # Folha 03: botões, potenciômetro, LDR
+├── SAIDAS.kicad_sch                    # Folha 04: LEDs, buzzer, I2C, borne
+├── MULTIFUNCTION_SHIELD_V1.kicad_pcb   # Layout da PCB
+├── MULTIFUNCTION_SHIELD_V1.kicad_dru   # Regras de projeto
+├── Zat_TitleBlock.kicad_wks            # Moldura padrão ZAT ELECTRONIC
+├── packages3D/                         # Modelos 3D usados nos renders
+├── imagem_1.png                        # Render 3D: vista superior
+├── imagem_2.png                        # Render 3D: isométrica frontal
+├── imagem_3.png                        # Render 3D: isométrica traseira
+├── LEIA-ME_REVISAO_R01.md              # Notas da revisão R01
 └── README.md
 ```
+
+> ℹ️ O projeto usa as bibliotecas globais **ZAT** (símbolos e footprints `ZAT_*`), mantidas fora deste repositório.
 
 ---
 
@@ -199,87 +335,124 @@ MULTIFUNCTION_SHIELD_V1/
 
 ### Instalação
 
-1. Encaixe o **MULTIFUNCTION SHIELD V1** diretamente nos conectores do Arduino Uno R3
-2. Conecte o Arduino ao computador via USB
-3. Abra a **Arduino IDE** ou **PlatformIO** e selecione a placa **Arduino Uno**
-4. Carregue seu sketch e comece a experimentar
+1. Encaixe o **MULTIFUNCTION SHIELD V1** nos conectores do Arduino Uno R3
+2. Conecte o Arduino ao computador pelo USB
+3. Abra a **Arduino IDE** ou o **PlatformIO** e selecione a placa **Arduino Uno**
+4. Carregue um dos exemplos abaixo
 
-### Exemplo — Piscar os 4 LEDs em sequência
+### Exemplo — LEDs em sequência (sem delay)
 
 ```cpp
-#define LED_AZUL    2
-#define LED_VERMELHO 3
-#define LED_VERDE   4
-#define LED_AMARELO 5
+// Acende os 4 LEDs em sequência usando millis() (não bloqueante)
+const uint8_t LEDS[] = {2, 3, 4, 5};      // azul, vermelho, verde, amarelo
+const unsigned long INTERVALO_MS = 300;
+
+uint8_t ledAtual = 0;
+unsigned long ultimoTempo = 0;
 
 void setup() {
-  pinMode(LED_AZUL,     OUTPUT);
-  pinMode(LED_VERMELHO, OUTPUT);
-  pinMode(LED_VERDE,    OUTPUT);
-  pinMode(LED_AMARELO,  OUTPUT);
+  for (uint8_t i = 0; i < 4; i++) pinMode(LEDS[i], OUTPUT);
 }
 
 void loop() {
-  digitalWrite(LED_AZUL, HIGH);    delay(300);
-  digitalWrite(LED_AZUL, LOW);
-  digitalWrite(LED_VERMELHO, HIGH); delay(300);
-  digitalWrite(LED_VERMELHO, LOW);
-  digitalWrite(LED_VERDE, HIGH);   delay(300);
-  digitalWrite(LED_VERDE, LOW);
-  digitalWrite(LED_AMARELO, HIGH); delay(300);
-  digitalWrite(LED_AMARELO, LOW);
+  if (millis() - ultimoTempo >= INTERVALO_MS) {
+    ultimoTempo = millis();
+    digitalWrite(LEDS[ledAtual], LOW);    // apaga o LED atual
+    ledAtual = (ledAtual + 1) % 4;        // passa para o próximo
+    digitalWrite(LEDS[ledAtual], HIGH);   // acende o próximo
+  }
 }
 ```
 
-### Exemplo — Leitura do potenciômetro e LDR
+### Exemplo — Leitura do potenciômetro e do LDR
 
 ```cpp
+// Lê o potenciômetro (A0) e o LDR (A1) a cada 500 ms e envia pela serial
+const unsigned long INTERVALO_MS = 500;
+unsigned long ultimoTempo = 0;
+
 void setup() {
   Serial.begin(9600);
 }
 
 void loop() {
-  int pot = analogRead(A0); // potenciômetro
-  int ldr = analogRead(A1); // sensor de luz
-  Serial.print("POT: "); Serial.print(pot);
-  Serial.print(" | LDR: "); Serial.println(ldr);
-  delay(500);
+  if (millis() - ultimoTempo >= INTERVALO_MS) {
+    ultimoTempo = millis();
+    int pot = analogRead(A0);   // potenciômetro
+    int ldr = analogRead(A1);   // sensor de luz
+    Serial.print("POT: ");  Serial.print(pot);
+    Serial.print(" | LDR: "); Serial.println(ldr);
+  }
 }
 ```
 
-### Exemplo — Botões com pull-up (pressionado = LOW)
+### Exemplo — Botões com pull-up e buzzer
 
 ```cpp
-#define BTN1 6
-#define BTN2 7
-#define BTN3 8
-#define BTN4 9
-#define BUZZER 10
+// Cada botão (pull-up externo: pressionado = LOW) toca um tom diferente no buzzer
+const uint8_t BOTOES[] = {6, 7, 8, 9};             // SW1..SW4
+const unsigned int TONS[] = {523, 659, 784, 1047};  // dó, mi, sol, dó agudo (Hz)
+const uint8_t BUZZER = 10;
 
 void setup() {
-  pinMode(BTN1, INPUT);
-  pinMode(BTN2, INPUT);
-  pinMode(BTN3, INPUT);
-  pinMode(BTN4, INPUT);
+  for (uint8_t i = 0; i < 4; i++) pinMode(BOTOES[i], INPUT);  // pull-up já está na placa
   pinMode(BUZZER, OUTPUT);
 }
 
 void loop() {
-  if (digitalRead(BTN1) == LOW) {
-    tone(BUZZER, 1000, 200); // aciona buzzer ao pressionar SW1
+  for (uint8_t i = 0; i < 4; i++) {
+    if (digitalRead(BOTOES[i]) == LOW) {
+      tone(BUZZER, TONS[i], 100);   // toca por 100 ms sem bloquear o loop
+    }
   }
 }
 ```
+
+---
+
+## 📅 Histórico de Revisões
+
+| Data | Revisão | O que mudou |
+|------|---------|-------------|
+| 28/06/2026 | V1 | Primeira publicação no GitHub: esquemático, PCB, renders e README |
+| 12/11/2026 | V1 · R01 | Reorganização: esquemático em capa A2 + 3 folhas, reanotação, footprints KiCad 10 / ZAT com modelos 3D, correção do contorno e dos courtyards, README corrigido (botões com pull-up) — ver `LEIA-ME_REVISAO_R01.md` |
+| 13/11/2026 | V1 · R01 | Ajustes finais da revisão R01 e atualização do repositório |
+| 05/12/2026 | V1 · R02 | **Parceria JLCPCB**: README reescrito (seção da parceria, como fabricar, dados da PCB, exemplos com `millis()`) e logos JLCPCB na biblioteca ZAT |
+| 🔜 | V1 · R02 | Logos ZAT ELECTRONIC + JLCPCB na serigrafia, DRC, novos renders e arquivos de fabricação em `production/` |
+
+### 🗓️ Linha do tempo da parceria
+
+| Data | Marco |
+|------|-------|
+| 18/09/2026 | Primeiro contato da JLCPCB com a ZAT ELECTRONIC |
+| 04/12/2026 | Parceria fechada para o MULTIFUNCTION SHIELD V1 (YouTube, LinkedIn, Instagram e GitHub) |
+| 05/12/2026 | Início da revisão R02 com o logo da JLCPCB na placa |
+| 🔜 | Fabricação das placas na JLCPCB |
+| 🔜 | Vídeo completo e Short no YouTube |
+
+---
 
 ## Sobre
 
 <div align="center">
 
-Projetado por **ZAT ELECTRONIC**
+Projetado por **ZAT ELECTRONIC** · Kenneth Zat, Engenheiro Eletrônico
 
-*MULTIFUNCTION SHIELD V1 — 2025 — Made in Brazil 🇧🇷*
+*"Não basta projetar o hardware, é preciso dar vida à placa."*
+
+**Em parceria com [JLCPCB](https://jlcpcb.com/pt/)** 🤝
+
+*MULTIFUNCTION SHIELD V1 — 2026 — Made in Brazil 🇧🇷*
+
+[![Site](https://img.shields.io/badge/Site-zatelectronic.github.io-black)](https://zatelectronic.github.io)
+[![YouTube](https://img.shields.io/badge/YouTube-@kennethzat-red?logo=youtube&logoColor=white)](https://youtube.com/@kennethzat)
+[![Instagram](https://img.shields.io/badge/Instagram-@ZATELECTRONIC-E4405F?logo=instagram&logoColor=white)](https://instagram.com/zatelectronic)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kennethzat-0A66C2)](https://linkedin.com/in/kennethzat)
+[![GitHub](https://img.shields.io/badge/GitHub-zatelectronic-181717?logo=github&logoColor=white)](https://github.com/zatelectronic)
+[![E-mail](https://img.shields.io/badge/E--mail-contato%40zatelectronic.com.br-blue)](mailto:contato@zatelectronic.com.br)
 
 [![KiCad](https://img.shields.io/badge/Projetado%20com-KiCad%2010-blue)](https://www.kicad.org/)
 [![Open Source Hardware](https://img.shields.io/badge/Open%20Source-Hardware-brightgreen)](https://www.oshwa.org/)
+[![JLCPCB](https://img.shields.io/badge/Fabricado%20por-JLCPCB-426FB6)](https://jlcpcb.com/pt/)
 
 </div>
